@@ -4,7 +4,7 @@ from sklearn import metrics
 from scipy.stats import bootstrap
 import numpy as np
 
-root = 'Proc_global_vbd'
+root = 'Path/to/csv/output'
 
 
 for file in os.listdir(root): 
