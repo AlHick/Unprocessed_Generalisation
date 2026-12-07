@@ -18,4 +18,5 @@ for file in os.listdir(root):
         df_bootstrap_sample = data_df.sample(n = len(data_df), replace = True)
         score = metrics.roc_auc_score(df_bootstrap_sample['targets'], df_bootstrap_sample['1'])
         scores.append(score)
-    print(read_file, np.percentile(scores,5), result, np.percentile(scores,95)) 
+    print(read_file, np.percentile(scores,2.5), result, np.percentile(scores,97.5)) 
+    
